@@ -1840,9 +1840,9 @@
   "ZS03"
  ],
  "list_id": "343012298",
- "pushed_at": "2026-11-21 08:35",
- "dashboard_generated": "2026-11-21 08:34",
- "rows": 1136,
+ "pushed_at": "2026-12-01 12:34",
+ "dashboard_generated": "2026-11-28 08:21",
+ "rows": 1232,
  "note": "2026-08-25: 1035-row payload rejected by TradingView (1000-row cap). State rolled back to the 493 actually live; resolved cache retained.",
  "lists": {
   "DR Watchlist US": "343012298",
